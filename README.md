@@ -6,9 +6,10 @@
 
 *This repository is a collection of Java implementations for core data structures, algorithms, and recursion exercises.*
 
-## What is inside
 
-### Algorithms
+## Included Implementions : 
+
+### 1 - Algorithms
 
 Sorting algorithm implementations with standalone demo programs.
 
@@ -17,7 +18,7 @@ Sorting algorithm implementations with standalone demo programs.
 - `Quick_Sort.java` - quick sort
 - `Selection_Sort.java` - selection sort
 
-### ArrayOfObjects
+### 2 - ArrayOfObjects
 
 Practice code for working with Java objects and a linked-list implementation located under `src/LinkedList/`.
 
@@ -26,21 +27,21 @@ Practice code for working with Java objects and a linked-list implementation loc
 - `src/LinkedList/Node.java` - node definition
 - `src/LinkedList/oopLinkedList.java` - object-oriented linked list example
 
-### ArrayQueueProject
+### 3 - ArrayQueueProject
 
 Fixed-size queue implemented with an array.
 
 - `ArrayQueue.java` - array-backed queue implementation
 - `Main.java` - demo entry point
 
-### ArrayStackProject
+### 4 - ArrayStackProject
 
 Fixed-size stack implemented with an array.
 
 - `ArrayStack.java` - array-backed stack implementation
 - `Main.java` - demo entry point
 
-### BinarySearchTree
+### 5 - BinarySearchTree
 
 Binary search tree implementation with insertion and traversal support.
 
@@ -48,7 +49,7 @@ Binary search tree implementation with insertion and traversal support.
 - `TreeNode.java` - node structure
 - `Main.java` - demo entry point
 
-### CustomArrayList
+### 6 - CustomArrayList
 
 Generic dynamic array implementation.
 
@@ -56,7 +57,7 @@ Generic dynamic array implementation.
 - `Main.java` - demo entry point
 - `test.java` - supporting test file
 
-### CustomCircularLinkedList
+### 7 - CustomCircularLinkedList
 
 Circular singly linked list implementation.
 
@@ -64,7 +65,7 @@ Circular singly linked list implementation.
 - `CircularNode.java` - node structure
 - `Main.java` - demo entry point
 
-### CustomDoublyLinkedList
+### 8 - CustomDoublyLinkedList
 
 Doubly linked list implementation with forward and backward links.
 
@@ -72,7 +73,7 @@ Doubly linked list implementation with forward and backward links.
 - `DoublyNode.java` - node structure
 - `Main.java` - demo entry point
 
-### CustomLinkedList
+### 9 - CustomLinkedList
 
 Singly linked list implementation with insertion, deletion, and display operations.
 
@@ -80,7 +81,7 @@ Singly linked list implementation with insertion, deletion, and display operatio
 - `Node.java` - node structure
 - `Main.java` - demo entry point
 
-### LinkedListQueueProject
+### 10 - LinkedListQueueProject
 
 Queue implemented with linked nodes.
 
@@ -88,7 +89,7 @@ Queue implemented with linked nodes.
 - `QueueNode.java` - node structure
 - `Main.java` - demo entry point
 
-### LinkedListStackProject
+### 11 - LinkedListStackProject
 
 Stack implemented with linked nodes.
 
@@ -96,11 +97,13 @@ Stack implemented with linked nodes.
 - `StackNode.java` - node structure
 - `Main.java` - demo entry point
 
-### Recursions
+### 12 - Recursions
 
 Recursive function examples.
 
 - `Main.java` - recursion demos such as sum, factorial, and Fibonacci
+
+<br>
 
 ## Project structure
 
@@ -122,27 +125,7 @@ JAVA-DSA-PROJECTS/
 
 Each project keeps its code inside `src/`, and most folders include a `Main.java` file for quick execution from the IDE.
 
-## How to run a project
-
-You can open any folder directly in IntelliJ IDEA and run the class that contains `main()`.
-
-For command-line execution inside a module directory, use the `src` folder:
-
-```bash
-cd <project-folder>/src
-javac *.java
-java Main
-```
-
-If the folder uses a different entry class name, replace `Main` with that class.
-
-## Notes
-
-- The repository is focused on learning and practice rather than a single production application.
-- Some folders contain IntelliJ project files (`.iml`) so they can be opened independently.
-- Compiled `.class` files are generated artifacts and do not need to be edited manually.
-
-
+<br>
 
 ## Contributing
 
