@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/#JAVA-DSA-PROJECTS.iml" filepath="$PROJECT_DIR$/.idea/#JAVA-DSA-PROJECTS.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Algorithms/Algorithms.iml" filepath="$PROJECT_DIR$/Algorithms/Algorithms.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ArrayQueueProject/ArrayQueueProject.iml" filepath="$PROJECT_DIR$/ArrayQueueProject/ArrayQueueProject.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ArrayStackProject/ArrayStackProject.iml" filepath="$PROJECT_DIR$/ArrayStackProject/ArrayStackProject.iml" />
+      <module fileurl="file://$PROJECT_DIR$/CustomArrayList/CustomArrayList.iml" filepath="$PROJECT_DIR$/CustomArrayList/CustomArrayList.iml" />
+      <module fileurl="file://$PROJECT_DIR$/CustomCircularLinkedList/CustomCircularLinkedList.iml" filepath="$PROJECT_DIR$/CustomCircularLinkedList/CustomCircularLinkedList.iml" />
+      <module fileurl="file://$PROJECT_DIR$/CustomDoublyLinkedList/CustomDoublyLinkedList.iml" filepath="$PROJECT_DIR$/CustomDoublyLinkedList/CustomDoublyLinkedList.iml" />
+      <module fileurl="file://$PROJECT_DIR$/CustomLinkedList/CustomLinkedList.iml" filepath="$PROJECT_DIR$/CustomLinkedList/CustomLinkedList.iml" />
+      <module fileurl="file://$PROJECT_DIR$/LearnDSA/LearnDSA.iml" filepath="$PROJECT_DIR$/LearnDSA/LearnDSA.iml" />
+      <module fileurl="file://$PROJECT_DIR$/LinkedListQueueProject/LinkedListQueueProject.iml" filepath="$PROJECT_DIR$/LinkedListQueueProject/LinkedListQueueProject.iml" />
+      <module fileurl="file://$PROJECT_DIR$/LinkedListStackProject/LinkedListStackProject.iml" filepath="$PROJECT_DIR$/LinkedListStackProject/LinkedListStackProject.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Recursions/Recursions.iml" filepath="$PROJECT_DIR$/Recursions/Recursions.iml" />
+    </modules>
+  </component>
+</project>
